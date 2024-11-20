@@ -1,4 +1,4 @@
-# What is SupeNux?
+## What is SupeNux?
 What is SupeNux really? Well, SupeNux is a OS built on Linux technology, which is basically built off of Ubuntu. It currently has 1 distro: [Raspberry Pi distro](https://github.com/gautamritvik/SupeNux/blob/main/SupeNux-Raspberry-Pi.md).
 
 # Creator
