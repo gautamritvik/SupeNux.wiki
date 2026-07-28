@@ -17,7 +17,7 @@ The complete license text is available in the [LICENSE](https://github.com/gauta
 ## Copyright
 
 ```
-SupeNux is an OS made on Linux technology.
+SupeNux is an OS made on Ubuntu.
 Copyright (C) 2024  Ritvik Gautam
 
 This program is free software: you can redistribute it and/or modify
@@ -36,4 +36,4 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 ## Open Source
 
-SupeNux is built on Linux technology and Ubuntu. All source code and build scripts are available on the [SupeNux GitHub repository](https://github.com/gautamritvik/SupeNux).
+SupeNux is built on Ubuntu. All source code and build scripts are available on the [SupeNux GitHub repository](https://github.com/gautamritvik/SupeNux).

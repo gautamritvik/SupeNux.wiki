@@ -2,7 +2,7 @@
 
 Welcome to SupeNux's official wiki! This will help you understand stuff better, troubleshoot problems, clear your confusions, and more.
 
-**SupeNux** is an operating system built on Linux technology, created by Ritvik Gautam. It is based on Ubuntu and aims to provide a unique, customized experience while remaining fully open-source.
+**SupeNux** is an operating system made on Ubuntu, created by Ritvik Gautam. It is based on Ubuntu and aims to provide a unique, customized experience while remaining fully open-source.
 
 ## Features
 

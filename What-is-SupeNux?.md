@@ -1,6 +1,6 @@
 # What is SupeNux?
 
-SupeNux is an operating system built on Linux technology, based on Ubuntu. It is designed to provide a unique, branded experience while maintaining the stability and software compatibility of Ubuntu.
+SupeNux is an operating system built on Ubuntu, based on Ubuntu. It is designed to provide a unique, branded experience while maintaining the stability and software compatibility of Ubuntu.
 
 ## Features
 
