@@ -1,5 +1,25 @@
 # What is SupeNux?
-What is SupeNux really? Well, SupeNux is a OS built on Linux technology, which is basically built off of Ubuntu. It currently has 1 distro: [Raspberry Pi distro](https://github.com/gautamritvik/SupeNux/blob/main/SupeNux-Raspberry-Pi.md).
+
+SupeNux is an operating system built on Linux technology, based on Ubuntu. It is designed to provide a unique, branded experience while maintaining the stability and software compatibility of Ubuntu.
+
+## Features
+
+- **Custom Branding:** From boot splash to desktop, SupeNux has its own identity
+- **Ubuntu Foundation:** Full compatibility with Ubuntu's software repositories and packages
+- **Open Source:** Licensed under the GNU AGPL v3 — free to use, modify, and share
+- **Beginner-Friendly:** Easy to install and use, whether on real hardware or in a virtual machine
+
+## Available Versions
+
+- **x86_64 (desktop):** Standard PC/laptop version (in development)
+- **Raspberry Pi:** ARM version available for Raspberry Pi devices
 
 ## Creator
-The creator of SupeNux is Ritvik Gautam, and he lives in Tampa, FL. He is interested in AI, tech, operating systems, and more. Go to his GitHub page by clicking [here](https://github.com/gautamritvik).
+
+The creator of SupeNux is **Ritvik Gautam**, based in Tampa, FL. He is interested in AI, technology, and operating systems. Visit his [GitHub profile](https://github.com/gautamritvik) for more projects.
+
+SupeNux is part of the Borealis Modern Free Open-Source Software (MFOSS) Project.
+
+---
+
+[Home](Home) | [Installation Guide](Installation-Guide) | [Build Instructions](Build-Instructions) | [License Info](License-Info) | [Support](Support)
